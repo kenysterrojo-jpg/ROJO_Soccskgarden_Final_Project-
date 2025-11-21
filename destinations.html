@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popular Destinations</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .destination-img {
+      width: 80%;
+      max-width: 600px;
+      border-radius: 10px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 40px 20px;
+    }
+
+    section {
+      background-color: #800000;
+      color: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      padding: 20px;
+      max-width: 400px;
+      transition: transform 0.3s;
+    }
+
+    section:hover {
+      transform: translateY(-10px);
+    }
+
+    section h2 {
+      text-align: center;
+      margin-top: 0;
+    }
+
+    section p {
+      text-align: justify;
+      line-height: 1.5;
+    }
+
+    section strong {
+      color: #ffd700;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #800000;
+      color: white;
+      margin-top: 40px;
+    }
+
+    /* Header styling for video */
+    .hero {
+      position: relative;
+      height: 400px; /* adjust as needed */
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+
+    .hero video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      padding: 50px 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header class="hero">
+  <video autoplay muted loop playsinline>
+    <source src="videos/VIDEO_DISTINATION.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <div class="hero-content">
+    <h1>Popular Destinations</h1>
+    <p>Explore the most stunning places across SOCCSKSARGEN</p>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="destinations.html">Destinations</a>
+  <a href="activities.html">Activities</a>
+  <a href="history.html">History & Culture</a>
+  <a href="plan-your-trip.html">Plan Your Trip</a>
+  <a href="contact.html" class="contact-btn">Contact</a>
+</nav>
+
+<main>
+  <section>
+    <h2>Lake Sebu</h2>
+    <img src="images/des_lakesebu.jpg" alt="Lake Sebu" class="destination-img">
+    <p>Known for its serene beauty and the gentle sight of floating lotus flowers, <strong>Lake Sebu in South Cotabato</strong> is a breathtaking destination that captures the heart of every traveler. Surrounded by lush mountains and misty mornings, the lake serves as the cultural and spiritual home of the <strong>T’boli people</strong>, known for their <strong>T’nalak weaving</strong>.</p>
+    <p><strong>Location:</strong> South Cotabato</p>
+  </section>
+
+  <section>
+    <h2>Asik-Asik Falls</h2>
+    <img src="images/des_asikasik.jpg" alt="Asik-Asik Falls" class="destination-img">
+    <p>This unique curtain-like waterfall, surrounded by lush greenery, is one of the most breathtaking natural wonders in the Philippines. The cascading water and peaceful sounds of nature create a magical, soul-refreshing experience.</p>
+    <p><strong>Location:</strong> Alamada, Cotabato</p>
+  </section>
+
+  <section>
+    <h2>Gumasa Beach</h2>
+    <img src="images/des_gumasabeach.JPG" alt="Gumasa Beach" class="destination-img">
+    <p>Dubbed the “Little Boracay of the South,” <strong>Gumasa Beach in Sarangani</strong> offers powdery white sands, crystal-clear waters, and stunning sunsets. It’s the perfect tropical escape for relaxation and scenic enjoyment.</p>
+    <p><strong>Location:</strong> Glan, Sarangani</p>
+  </section>
+</main>
+
+<footer>
+  <p>Contact us: info@discoversoccsksargen.ph | (+63) 917-654-3210</p>
+  <p>&copy; 2025 Discover SOCCSKSARGEN</p>
+</footer>
+
+</body>
+</html>

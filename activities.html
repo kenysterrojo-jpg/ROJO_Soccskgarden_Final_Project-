@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activities & Experiences</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .box {
+     
+    }
+
+    section h2 {
+      margin-top: 30px;
+      color: #800000;
+    }
+
+    /* Video header styles */
+    .hero {
+      position: relative;
+      height: 60vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    .hero h1,
+    .hero p {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Images styling */
+    .images {
+      display: flex;
+      gap: 10px;
+      margin: 15px 0;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .activity-img {
+      width: 30%;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 3px solid #800000; /* maroon border */
+    }
+
+    /* Bullet list styling */
+    .activities-list {
+      list-style-type: disc;
+      padding-left: 20px;
+      margin: 10px 0 20px 0;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <video autoplay muted loop playsinline>
+      <source src="videos/VIDEO_INDEX.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <h1>Activities & Experiences</h1>
+    <p>Find adventure, culture, and flavor in every corner of SOCCSKSARGEN</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="activities.html">Activities</a>
+    <a href="history.html">History & Culture</a>
+    <a href="plan-your-trip.html">Plan Your Trip</a>
+    <a href="contact.html" class="contact-btn">Contact</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Adventure</h2>
+      <ul class="activities-list">
+        <li>Zipline over the stunning Lake Sebu and take in the breathtaking view of its calm waters, lush forests, and the majestic Seven Falls from above — an adventure that combines thrill and beauty in one unforgettable ride.</li>
+        <li>Climb the scenic trails of Mt. Matutum, a dormant volcano surrounded by cool mountain air and flourishing greenery. As you ascend, you’ll be rewarded with panoramic views and a sense of peace that only nature can give.</li>
+        <li>Swim beneath the refreshing Asik-Asik Falls in North Cotabato, where crystal-clear waters flow gently from a curtain of lush green walls. It’s a magical spot that feels like stepping into a hidden paradise.</li>
+        <li>Relax on the powdery white sands of Gumasa Beach in Sarangani, known as the “Little Boracay of the South,” and enjoy the calm waves and golden sunsets that make it a perfect summer escape.</li>
+        <li>Discover the vibrant culture of the T’boli people in Lake Sebu and witness their world-renowned T’nalak weaving — a sacred art passed down through generations, reflecting their dreams, faith, and connection to nature.</li>
+      </ul>
+      <div class="images">
+        <img src="images/adventurepic2.png" alt="Adventure Image 1" class="activity-img">
+        <img src="images/adventurepic1.png" alt="Adventure Image 2" class="activity-img">
+        <img src="images/adventurepic3.png" alt="Adventure Image 3" class="activity-img">
+      </div>
+    </section>
+
+    <section>
+      <h2>Culture</h2>
+      <ul class="activities-list">
+        <li>Witness the fascinating T’nalak weaving of the T’boli tribe in Lake Sebu, where each handwoven fabric tells a story inspired by dreams, faith, and the tribe’s deep connection to nature and tradition.</li>
+        <li>Join the vibrant Kalilangan Festival in General Santos City, a lively celebration filled with street dances, cultural performances, and colorful parades that showcase the city’s unity and rich cultural heritage.</li>
+        <li>Explore heritage sites and traditional markets across the region, where local craftsmanship, native delicacies, and the warm hospitality of the people bring SOCCSKSARGEN’s culture to life.</li>
+        <li>Experience the excitement of Sarangani Bay Festival, the country’s biggest beach event, where music, sports, and ocean adventures create a fun-filled atmosphere by the sea.</li>
+        <li>Discover the unique flavors of Mindanaoan cuisine — from savory tuna dishes in General Santos City to sweet delicacies made from coconuts and rice — each bite reflecting the region’s rich cultural blend.</li>
+      </ul>
+      <div class="images">
+        <img src="images/culturepic2.png" alt="Culture Image 1" class="activity-img">
+        <img src="images/culturepic1.png" alt="Culture Image 2" class="activity-img">
+        <img src="images/culturepic3.png" alt="Culture Image 3" class="activity-img">
+      </div>
+    </section>
+
+    <section>
+      <h2>Food</h2>
+      <ul class="activities-list">
+        <li>Taste the freshest tuna dishes in General Santos City, proudly known as the “Tuna Capital of the Philippines,” where every bite captures the rich flavor of the sea and the city’s vibrant fishing culture.</li>
+        <li>Try “pastil,” a beloved local rice meal wrapped in banana leaves, often filled with shredded chicken or beef — a simple yet flavorful dish that reflects the warmth and creativity of Mindanaoan cooking.</li>
+        <li>Experience traditional delicacies in local festivals, where stalls overflow with colorful sweets, grilled treats, and native snacks that bring communities together in celebration and joy.</li>
+        <li>Savor the comforting taste of “tilapia” dishes from the cool waters of Lake Sebu, freshly cooked and served with local spices that perfectly capture the essence of the region.</li>
+        <li>Discover the unique blend of cultures through every meal, from spicy dishes influenced by nearby regions to sweet desserts made with coconut and rice — a true feast for both the heart and the soul.</li>
+      </ul>
+      <div class="images">
+        <img src="images/foodpic1.png" alt="Food Image 1" class="activity-img">
+        <img src="images/foodpic2.png" alt="Food Image 2" class="activity-img">
+        <img src="images/foodpic3.png" alt="Food Image 3" class="activity-img">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+  <p>Contact us: tourismregion12@gmail.com | (02) 1234-5678</p>
+  <p>&copy; 2025 Discover SOCCSKSARGEN</p>
+</footer>
+
+</body>
+</html>

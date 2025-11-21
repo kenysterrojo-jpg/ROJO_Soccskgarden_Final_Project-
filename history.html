@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our History & Culture</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .box {
+      background-color: #800000;
+      color: white;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 8px;
+      line-height: 1.6;
+    }
+    section h2 {
+      margin-top: 30px;
+      color: #800000;
+    }
+
+    /* Hero video adjustments */
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 60vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      overflow: hidden;
+    }
+
+    .hero video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    .hero h1, .hero p {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+      padding: 0 20px;
+    }
+
+    /* Design pictures section */
+    .images {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin: 30px 0;
+    }
+
+    /* Large top image */
+    .design-img-large {
+      width: 100%;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 3px solid #800000;
+    }
+
+    /* Grid for 6 small images */
+    .small-images-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+
+    .design-img-small {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 3px solid #800000;
+    }
+  </style>
+</head>
+<body>
+
+<header class="hero">
+  <video autoplay muted loop playsinline>
+    <source src="videos/VIDEO_DISTINATION.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <h1>Our History & Culture</h1>
+  <p>Discover the traditions that shaped SOCCSKSARGEN</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="destinations.html">Destinations</a>
+  <a href="activities.html">Activities</a>
+  <a href="history.html">History & Culture</a>
+  <a href="plan-your-trip.html">Plan Your Trip</a>
+  <a href="contact.html" class="contact-btn">Contact</a>
+</nav>
+
+<main>
+  <h2>Our History</h2>
+
+  <div class="box">
+    SOCCSKSARGEN’s story is one of unity in diversity, a land where history, culture, and progress come together in perfect harmony. Long before it became a thriving region, it was home to the T’boli, B’laan, Manobo, and Maguindanaon people — Indigenous communities deeply connected to the land and their traditions. Their way of life revolved around nature, from fishing in crystal-clear lakes to crafting intricate beadwork and weaving the sacred T’nalak cloth made from abaca fibers. The T’nalak, known as the “dream weavers’ fabric,” beautifully represents their artistry and their spiritual link to their ancestors, a symbol that continues to define the soul of the region today.
+  </div>
+
+  <div class="box">
+    As time passed, SOCCSKSARGEN grew into a crossroads of cultures and stories. During the era of the Sultanate of Maguindanao, the region became a hub of trade and faith, connecting nearby islands through commerce and cultural exchange. In the early 1900s, settlers from Luzon and the Visayas arrived, bringing with them new traditions, languages, and farming skills. Their arrival blended with the Indigenous way of life, creating a community built on cooperation, respect, and shared dreams. Together, they transformed SOCCSKSARGEN into a land of abundance — rich in agriculture, fishing, and vibrant local industries.
+  </div>
+
+  <div class="box">
+    Today, SOCCSKSARGEN stands as a living testament to harmony and resilience. Its people continue to honor their roots through colorful celebrations like the T’nalak Festival in South Cotabato and the Kalilangan Festival in General Santos City. From the breathtaking views of Lake Sebu to the lively streets of General Santos, the region welcomes everyone with warmth, culture, and pride. Every story, every smile, and every tradition reflects the heart of a place that continues to grow while staying true to its heritage — a region where the past and present come together to create something truly extraordinary.
+  </div>
+
+  <!-- Design pictures section -->
+  <div class="images">
+    <!-- Large top image -->
+    <img src="images/design_large.png" alt="Design Large" class="design-img-large">
+
+    <!-- Grid of 6 small images -->
+    <div class="small-images-grid">
+      <img src="images/image1.png" alt="Design Image 1" class="design-img-small">
+      <img src="images/image2.png" alt="Design Image 2" class="design-img-small">
+      <img src="images/image3.png" alt="Design Image 3" class="design-img-small">
+      <img src="images/image4.png" alt="Design Image 4" class="design-img-small">
+      <img src="images/image5.png" alt="Design Image 5" class="design-img-small">
+      <img src="images/image6.png" alt="Design Image 6" class="design-img-small">
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <p>Contact us: tourismregion12@gmail.com | (02) 1234-5678</p>
+  <p>&copy; 2025 Discover SOCCSKSARGEN</p>
+</footer>
+
+</body>
+</html>

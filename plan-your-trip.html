@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan Your Trip</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Hero video adjustments */
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 60vh; /* adjust as needed */
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      overflow: hidden;
+    }
+
+    .hero video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    .hero h1, .hero p {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+      padding: 0 20px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header changed from image to video -->
+<header class="hero">
+  <video autoplay muted loop playsinline>
+    <source src="videos/VIDEO_INDEX.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <h1>Plan Your Trip</h1>
+  <p>Get ready for your unforgettable adventure in SOCCSKSARGEN</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="destinations.html">Destinations</a>
+  <a href="activities.html">Activities</a>
+  <a href="history.html">History & Culture</a>
+  <a href="plan-your-trip.html">Plan Your Trip</a>
+  <a href="contact.html" class="contact-btn">Contact</a>
+</nav>
+
+<main>
+  <h2>3-Day Itinerary</h2>
+  <table>
+    <tr><th>Day</th><th>Activities</th></tr>
+    <tr><td>Day 1</td><td>Arrival in General Santos City, city tour, and tuna dinner.</td></tr>
+    <tr><td>Day 2</td><td>Visit Lake Sebu and Seven Falls, experience T’nalak weaving.</td></tr>
+    <tr><td>Day 3</td><td>Beach day in Gumasa, souvenir shopping, departure.</td></tr>
+  </table>
+
+  <h2>Travel Tips</h2>
+  <ul>
+    <li>Respect local customs and traditions.</li>
+    <li>Bring cash; ATMs may not be available in remote areas.</li>
+    <li>Stay hydrated and wear sun protection.</li>
+  </ul>
+
+  <h2>Packing Checklist</h2>
+  <ul>
+    <li>Comfortable clothes and footwear</li>
+    <li>Reusable water bottle</li>
+    <li>Camera or phone charger</li>
+    <li>Personal medicines</li>
+  </ul>
+
+  <h2>Contact Form</h2>
+  <form>
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email Address" required>
+    <input type="date" placeholder="Planned Visit Date">
+    <input type="number" placeholder="Number of Travelers" min="1">
+    <textarea rows="5" placeholder="Your Questions or Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+</main>
+
+<footer>
+  <p>Contact us: info@discoversoccsksargen.ph | (+63) 917-654-3210</p>
+  <p>&copy; 2025 Discover SOCCSKSARGEN</p>
+</footer>
+
+</body>
+</html>
